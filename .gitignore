@@ -1,0 +1,19 @@
+# Maven build outputs
+/target/
+
+# IDE configurations
+/.idea/
+*.iml
+/.settings/
+/.classpath
+/.project
+
+# Playwright & Test reports
+/test-output/
+/playwright-report/
+/blob-report/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
